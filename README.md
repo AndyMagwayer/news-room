@@ -1,4 +1,13 @@
 # News Room
+
+## Automotive News Layout
+
+The current entry page is an automotive news layout with a featured story, slide controls and article cards.
+
+Preview the layout in a browser. The older checklist below is not a list of verified backend features such as signup, saved preferences or bookmarks.
+
+**Project files:** [index.html](./index.html) · [main.css](./main.css)
+
 ![Image alt](https://github.com/AndyMagwayer/news-room/blob/main/Screenshot%202023-09-26%20213246.png)
 News Room is a web application that allows users to read and browse through news articles from different sources. It provides a user-friendly interface and a wide range of news categories to choose from. The application is built using Python and Flask framework.
 
