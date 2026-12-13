@@ -1,4 +1,11 @@
 # News Room
+
+## Static preview and the scroll control
+
+Open [index.html](index.html) to review the feature and article-card layout. The page's reference to [script.js](script.js) uses `svrc` rather than `src`, and the scroll binding in the file is commented out. The current page does not initialize the back-to-top behavior just by loading the HTML.
+
+When reviewing it as a design sample, test layout and typography separately from the scroll button. The visual preview does not demonstrate an active news service.
+
 ![Image alt](https://github.com/AndyMagwayer/news-room/blob/main/Screenshot%202023-09-26%20213246.png)
 News Room is a web application that allows users to read and browse through news articles from different sources. It provides a user-friendly interface and a wide range of news categories to choose from. The application is built using Python and Flask framework.
 
